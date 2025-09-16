@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Mooiste 💖</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="entry-screen">
+    <h1>Enter the secret code, beautiful 💖</h1>
+    <input type="password" id="codeInput" placeholder="Your secret code..." />
+    <button onclick="checkCode()">Enter</button>
+  </div>
+
+  <div id="welcome-screen" class="hidden">
+    <h2>Welcome my love, enjoy your stay.<br>— From Mr Gouws 💕</h2>
+  </div>
+
+  <div id="main-site" class="hidden">
+    <nav>
+        <nav>
+  <button onclick="showBlock('love-letter')">💌 Love Letter</button>
+  <button onclick="showBlock('notes')">📝 Notes</button>
+  <button onclick="showBlock('gallery')">📸 Gallery</button>
+  <button onclick="showBlock('moments')">💐 Gardern</button>
+ 
+  <button onclick="showBlock('playlist')">🎶 Playlist</button>
+</nav>
+        
+    <!-- Add below your nav -->
+<div id="content-blocks">
+  <div class="content-block hidden" id="love-letter">
+    <h3>💌 Love Letter</h3>
+    <p>My dearest mooiste, you are the light in every line I write...</p>
+    <p>The day I met you my heart already knew that i found what I was looking for. That day I met you I did'nt know that you would be so important to me, even if we did'nt meet that day i still believe that fate would have brought me and you together as how it should be. You are GOD most precious and  most beautifull creation that he created. When ever the world gets mean to you , run to GOD as he is our savior ,but always rember i am also here ready when ever you need me. i have loved someone before but this is nothing comapare to loving you ,show me where it hurts the most so that i can know where to love you the hardest , our love is still yet an adventure to come , as i already know that loving you would makes me the happiest men. I am still learning everyday how to love you more then yesterday ,I am still learning how to become a better men and i am so greatfull for your suport and having patience with me. Our story is not over it is indeed the beginning.
+    <p> I love you so much my mooiste.</p>
+    <button onclick="closeBlock()">Close</button>
+  </div>
+
+  <div class="content-block hidden" id="notes">
+    <h3>📝 Notes</h3>
+    <p>Little things I love about you: your laugh, your eyes, your heart...
+        <p>I love the way how you smile ,it so soft like clouds</p>
+        <p>I Love how i look next to you</p>
+        <p>I love your soft beautiful hands </p>
+        <p>I love your body , for real you are so sexy</p>
+        <p>I love the way we hug eachother,its so magical</p>
+        <p>I love the way how you talk to me </p>
+        <p>I love your hair so much especially your bolla</p>
+        <p>I love that fact that you alway defending me</p>
+        <p>I love the way you walk, i and don't think thats weird</p>
+        <p>I Love your lips ,i love the way how it felt on mine</p>
+        <p>I love how you can alway talk to me when ever you are feeling sad.I love your nose so much.I can go and on but i wanna get to the point...I LOVE YOU CORNE</p>
+    </p>
+    <button onclick="closeBlock()">Close</button>
+  </div>
+
+ 
+
+<div class="content-block hidden" id="moments">
+  <h3>🕰️ The Gardern</h3>
+  <p>You deserve more then a gardern full of roses.</p>
+   <div class="moments-scroll">
+    <div class="moments-row">
+      <img src="images/OIP (1).webp" alt="Moment 1" class="moments-img" />
+      <img src="images/OIP (10).webp" alt="Moment 2" class="moments-img" />
+    </div>
+    <div class="moments-row">
+      <img src="images/OIP (11).webp" alt="Moment 3" class="moments-img" />
+      <img src="images/OIP (12).jpg" alt="Moment 4" class="moments-img" />
+    </div>
+     <div class="moments-row">
+      <img src="images/OIP (13).jpg" alt="Moment 3" class="moments-img" />
+      <img src="images/OIP (8).webp" alt="Moment 4" class="moments-img" />
+    </div>
+     <div class="moments-row">
+      <img src="images/OIP (14).jpg" alt="Moment 3" class="moments-img" />
+      <img src="images/OIP (15).jpg" alt="Moment 4" class="moments-img" />
+    </div>
+     <div class="moments-row">
+      <img src="images/OIP (2).webp" alt="Moment 3" class="moments-img" />
+      <img src="images/OIP (3).webp" alt="Moment 4" class="moments-img" />
+    </div>
+     <div class="moments-row">
+      <img src="images/OIP (4).webp" alt="Moment 3" class="moments-img" />
+      <img src="images/OIP (5).webp" alt="Moment 4" class="moments-img" />
+    </div>
+     <div class="moments-row">
+      <img src="images/OIP (6).webp" alt="Moment 3" class="moments-img" />
+      <img src="images/OIP (7).webp" alt="Moment 4" class="moments-img" />
+    </div>
+    <div class="moments-row">
+      <img src="images/OIP (8).webp" alt="Moment 3" class="moments-img" />
+      <img src="images/OIP (9).webp" alt="Moment 4" class="moments-img" />
+    </div>
+   
+    <!-- Add more rows as needed -->
+  </div>
+
+
+
+  <button onclick="closeBlock()">Close</button>
+</div>
+
+
+<div class="content-block hidden" id="gallery">
+  <h3>📸 Gallery</h3>
+  <p>Moments that make my heart smile:</p>
+
+  <div class="gallery-scroll">
+    <div class="gallery-row">
+      <img src="images/WhatsApp Image 2025-09-16 at 19.37.05_2a820f26.jpg" alt="Memory 1" class="gallery-img" />
+      <img src="images/WhatsApp Image 2025-09-16 at 19.37.06_bf590555.jpg" alt="Memory 2" class="gallery-img" />
+    </div>
+    <div class="gallery-row">
+      <img src="images/WhatsApp Image 2025-09-16 at 19.37.07_3e36b6c9.jpg" alt="Memory 3" class="gallery-img" />
+      <img src="images/WhatsApp Image 2025-09-16 at 19.37.06_7493a053.jpg" alt="Memory 4" class="gallery-img" />
+    </div>
+   <div class="gallery-row">
+      <img src="images/WhatsApp Image 2025-09-16 at 19.37.07_51aef1c8.jpg" alt="Memory 3" class="gallery-img" />
+      <img src="images/WhatsApp Image 2025-09-16 at 19.37.07_7b6923ae.jpg" alt="Memory 4" class="gallery-img" />
+    </div>
+    <div class="gallery-row">
+      <img src="images/WhatsApp Image 2025-09-16 at 19.37.07_c9f25e93.jpg" alt="Memory 3" class="gallery-img" />
+      <img src="images/WhatsApp Image 2025-09-16 at 19.37.06_4743e768.jpg" alt="Memory 4" class="gallery-img" />
+    </div>
+    <!-- 🎥 Add your video here -->
+    <video controls class="gallery-video">
+      <source src="videos/WhatsApp Video 2025-09-16 at 19.39.08_5b40f4e2.mp4" type="video/mp4"/>
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+
+
+    <!-- Add more rows as needed -->
+  </div>
+
+  <button onclick="closeBlock()">Close</button>
+</div>
+  
+
+  <div class="content-block hidden" id="playlist">
+    <h3>🎶 Playlist</h3>
+    <p>Our soundtrack of love:</p>
+    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/4QCHSVQeU0LXtGPwA70nq0?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    
+    <button onclick="closeBlock()">Close</button>
+  </div>
+</div>
+
+  <!-- Add more blocks like gallery, moments, etc. -->
+</div>
+    <div class="background-effects"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
